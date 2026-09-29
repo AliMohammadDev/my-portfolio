@@ -110,16 +110,6 @@ export const projects = [
     category: "WordPress"
   },
   {
-    id: 9,
-    title: "Nouh Agency",
-    description:
-      "Modern corporate portfolio website for a digital solutions agency. Designed to showcase the company's services, expertise, projects, and team with a clean user experience, responsive design, and strong brand identity.",
-    tech: ["React.js", "TypeScript", "Tailwind CSS", "Laravel"],
-    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80",
-    demo: "https://nouh-agency.com/",
-    category: "Full-Stack"
-  },
-  {
     id: 10,
     title: "DELVE Order Management System",
     description:
