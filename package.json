@@ -1,41 +1,39 @@
 {
   "homepage": "https://alimohammaddev.github.io/my-portfolio",
-  "name": "react-example",
+  "name": "ali-mohammad-portfolio",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --port=3000 --host=0.0.0.0",
-    "build": "vite build",
-    "preview": "vite preview",
-    "clean": "rm -rf dist",
-    "lint": "tsc --noEmit",
-    "predeploy": "pnpm build",
-    "deploy": "gh-pages -d dist"
+    "dev": "next dev --port 3000 --hostname 0.0.0.0",
+    "build": "next build",
+    "start": "next start --port 3000 --hostname 0.0.0.0",
+    "preview": "next start --port 3000 --hostname 0.0.0.0",
+    "typecheck": "next typegen && tsc --noEmit",
+    "lint": "pnpm typecheck",
+    "build:static": "NEXT_STATIC_EXPORT=true NEXT_PUBLIC_BASE_PATH=/my-portfolio next build",
+    "clean": "rm -rf .next out dist",
+    "deploy": "pnpm build:static && gh-pages -d out --dotfiles"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
-    "@google/genai": "^1.52.0",
-    "@tailwindcss/vite": "^4.3.0",
-    "@vitejs/plugin-react": "^5.2.0",
-    "dotenv": "^17.4.2",
-    "express": "^4.22.1",
     "lucide-react": "^0.546.0",
     "motion": "^12.38.0",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
-    "vite": "^6.4.2"
+    "next": "^16.5.1"
   },
   "devDependencies": {
-    "@types/express": "^4.17.25",
     "@types/node": "^22.19.18",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
-    "autoprefixer": "^10.5.0",
     "gh-pages": "^6.3.0",
-    "tailwindcss": "^4.3.0",
-    "tsx": "^4.21.0",
+    "tailwindcss": "^4.3.5",
     "typescript": "~5.8.3",
-    "vite": "^6.2.3"
+    "@tailwindcss/postcss": "^4.3.5",
+    "postcss": "^8.5.6"
+  },
+  "engines": {
+    "node": ">=20.9.0"
   }
 }
