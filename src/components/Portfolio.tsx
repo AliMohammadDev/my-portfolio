@@ -142,7 +142,7 @@ function ProjectCard({ project }: { project: (typeof projects)[number] }) {
         {imageFailed ? (
           <div className="project-image-fallback"><Code size={42} aria-hidden="true" /><span>{copy.title}</span></div>
         ) : (
-          <img src={project.image} alt={format(t.projects.preview, { title: copy.title })} loading="lazy" decoding="async" onError={() => setImageFailed(true)} />
+          <img src={project.image} alt={format(t.projects.preview, { title: copy.title })} style={{ objectPosition: project.imagePosition }} loading="lazy" decoding="async" onError={() => setImageFailed(true)} />
         )}
         <span className="project-category">{t.projects.categories[project.category]}</span>
       </div>

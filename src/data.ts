@@ -5,7 +5,7 @@ export const personalData = {
   "email": "aloshmohammad2001@gmail.com",
   "phone": "+963951548685",
   "github": "https://github.com/AliMohammadDev",
-  "linkedin": "https://linkedin.com/in/AliMohammad",
+  "linkedin": "https://www.linkedin.com/in/aliahmedmohammad",
   "experienceYears": 5,
   "projectsCount": 10
 };
@@ -75,10 +75,22 @@ export type Project = {
   id: keyof Translation['projects']['items'];
   tech: string[];
   image: string;
+  imagePosition?: string;
   demo?: string;
   category: ProjectCategory;
 };
 export const projects: Project[] = [
+  {
+    "id": "kadrx",
+    "tech": [
+      "API Development",
+      "Role-Based Access"
+    ],
+    "image": `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/projects/kadrx.png`,
+    "imagePosition": "right top",
+    "demo": "https://kadrx.com/",
+    "category": "backend"
+  },
   {
     "id": "1",
     "tech": [
@@ -213,6 +225,6 @@ export const experience: { id: keyof Translation['experience']; url: string }[] 
   },
   {
     "id": "voom",
-    "url": "https://voom-eg.com/"
+    "url": "https://www.voom.ltd/"
   }
 ];

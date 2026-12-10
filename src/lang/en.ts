@@ -62,13 +62,13 @@ export const en = {
     "nouh": {
       "company": "Nouh Agency",
       "role": "Backend Developer",
-      "period": "2024 - Present",
-      "description": "Developing backend systems using Laravel, building e-commerce and POS solutions, and managing warehouse systems."
+      "period": "Nov 2025 - Present",
+      "description": "Developing Laravel backend systems and APIs for e-commerce, POS, inventory, and warehouses. Building court booking and subscription systems, automating internal company processes, and implementing employee management and role-based access."
     },
     "voom": {
       "company": "Voom",
       "role": "Backend Developer",
-      "period": "2023 - 2024",
+      "period": "Mar 2024",
       "description": "Built REST APIs using Node.js and Express, worked on VR real estate platforms and SaaS admin dashboards."
     }
   },
@@ -111,6 +111,10 @@ export const en = {
       "fullstack": "Full-Stack"
     },
     "items": {
+      "kadrx": {
+        "title": "Kadrx — Recruitment Platform",
+        "description": "Backend and API development for a recruitment platform connecting job seekers and employers in Syria. Includes job postings, user profiles, job applications, and user roles."
+      },
       "1": {
         "title": "Elite Racket",
         "description": "A comprehensive subscription and court booking platform for padel and tennis. Features real-time reservations, membership management, and a robust admin dashboard for payments and scheduling."
