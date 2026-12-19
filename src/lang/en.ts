@@ -111,22 +111,6 @@ export const en = {
       "fullstack": "Full-Stack"
     },
     "items": {
-      "kadrx": {
-        "title": "Kadrx — Recruitment Platform",
-        "description": "Backend and API development for a recruitment platform connecting job seekers and employers in Syria. Includes job postings, user profiles, job applications, and user roles."
-      },
-      "1": {
-        "title": "Elite Racket",
-        "description": "A comprehensive subscription and court booking platform for padel and tennis. Features real-time reservations, membership management, and a robust admin dashboard for payments and scheduling."
-      },
-      "2": {
-        "title": "almanzel-alhadith",
-        "description": "Full-scale e-commerce solution with integrated POS, inventory management, and multi-channel shipping. Supports multiple local payment gateways and features a PWA admin dashboard."
-      },
-      "3": {
-        "title": "almanzel-alhadith Admin & API",
-        "description": "Complete e-commerce and retail management system with POS, cashier operations, inventory tracking, supplier management, warehouse handling, shipping integration, and advanced admin dashboard features."
-      },
       "4": {
         "title": "Real Estate VR",
         "description": "Interactive 3D real estate platform allowing users to navigate properties in a virtual environment. Features advanced filtering by location and price with smooth animations."

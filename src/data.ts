@@ -81,52 +81,6 @@ export type Project = {
 };
 export const projects: Project[] = [
   {
-    "id": "kadrx",
-    "tech": [
-      "API Development",
-      "Role-Based Access"
-    ],
-    "image": `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/projects/kadrx.png`,
-    "imagePosition": "right top",
-    "demo": "https://kadrx.com/",
-    "category": "backend"
-  },
-  {
-    "id": "1",
-    "tech": [
-      "Laravel",
-      "MySQL",
-      "Tailwind CSS",
-      "Reverb"
-    ],
-    "image": "https://images.unsplash.com/photo-1766675122854-28fc70f50132?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0ZW5uaXMlMjBjb3VydCUyMG91dGRvb3J8ZW58MXx8fHwxNzcwNDUzOTM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "demo": "https://elite-racket.com/",
-    "category": "backend"
-  },
-  {
-    "id": "2",
-    "tech": [
-      "Laravel",
-      "Filament",
-      "PWA",
-      "MySQL"
-    ],
-    "image": "https://t4.ftcdn.net/jpg/05/69/21/75/240_F_569217527_O9eTUdEmBURUpxzawhBANGQfVPPPnBr8.jpg",
-    "demo": "https://almanzel-alhadith.com/",
-    "category": "ecommerce"
-  },
-  {
-    "id": "3",
-    "tech": [
-      "Laravel",
-      "Filament",
-      "MySQL",
-      "PWA"
-    ],
-    "image": "https://cdn.dribbble.com/userupload/3060498/file/original-6cf9876badef099d8d0a3cd4fd421cec.png?resize=400x0",
-    "category": "ecommerce"
-  },
-  {
     "id": "4",
     "tech": [
       "React",

@@ -163,7 +163,8 @@ function ProjectCard({ project }: { project: (typeof projects)[number] }) {
 }
 
 const serviceIcons = { Server, Code, LayoutDashboard, ShoppingBag };
-const categories = ['all', 'saas', 'ecommerce', 'backend', 'wordpress', 'fullstack'] as const;
+const categories = (['all', 'saas', 'ecommerce', 'backend', 'wordpress', 'fullstack'] as const)
+  .filter((category) => category === 'all' || projects.some((project) => project.category === category));
 
 export default function Portfolio() {
   const { t } = useLanguage();
