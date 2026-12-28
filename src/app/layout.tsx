@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
 import { preferencesScript } from './preferences-script';
+import PageLoader from '../components/PageLoader';
 import '../index.css';
 
 export const metadata: Metadata = {
@@ -21,7 +22,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           dangerouslySetInnerHTML={{ __html: preferencesScript }}
         />
       </head>
-      <body>{children}</body>
+      <body>
+        <PageLoader />
+        <noscript><style>{'.page-loader { display: none; }'}</style></noscript>
+        {children}
+      </body>
     </html>
   );
 }

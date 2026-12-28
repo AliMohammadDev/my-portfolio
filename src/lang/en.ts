@@ -28,15 +28,24 @@ export const en = {
   "common": {
     "skip": "Skip to content",
     "backToTop": "Back to top",
-    "whatsapp": "Contact Ali on WhatsApp (opens in a new tab)",
+    "whatsapp": "Open WhatsApp chat",
     "whatsappTitle": "Let's talk on WhatsApp"
+  },
+  "whatsapp": {
+    "title": "Contact me",
+    "description": "Write a message and let's talk about your project on WhatsApp.",
+    "messageLabel": "Your message",
+    "placeholder": "Write your message here...",
+    "send": "Send via WhatsApp",
+    "sendLabel": "Send your message via WhatsApp (opens in a new tab)",
+    "close": "Close WhatsApp chat"
   },
   "hero": {
     "available": "Available for hire",
     "intro": "Hi, I'm {name}",
     "titleStart": "Building",
     "titleHighlight": "robust & scalable",
-    "titleEnd": "backend solutions.",
+    "titleEnd": "web applications.",
     "description": "Backend / Full Stack Developer engineering performance-driven systems and seamless user experiences.",
     "viewProjects": "View projects",
     "talk": "Let's talk",
