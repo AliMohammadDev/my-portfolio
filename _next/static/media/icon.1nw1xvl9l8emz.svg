@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ali Mohammad">
+  <rect x="0.5" y="0.5" width="63" height="63" rx="15.5" fill="#0b1220" stroke="#263348"/>
+  <path fill="#edf2fa" fill-rule="evenodd" d="M25 13h8l14 38h-9l-2.5-7h-13L20 51h-9l14-38Zm4 11-4 12h8l-4-12Z"/>
+  <circle cx="53" cy="47" r="4" fill="#6ee7b7"/>
+</svg>
