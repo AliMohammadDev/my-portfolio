@@ -335,7 +335,7 @@ export default function Portfolio() {
                 </a>
                 <a href={`tel:${personalData.phone}`} className="contact-link">
                   <span className="icon-tile shrink-0"><Phone size={21} aria-hidden="true" /></span>
-                  <span><span className="text-muted text-sm block mb-1">{t.contact.phone}</span><bdi dir="ltr" className="font-semibold">{personalData.phone}</bdi></span>
+                  <span><span className="text-muted text-sm block mb-1">{t.contact.phone}</span><bdi dir="ltr" className="font-semibold whitespace-nowrap">{personalData.phone.replace(/^(\+\d{3})(\d{3})(\d{3})(\d{3})$/, '($1) $2 $3 $4')}</bdi></span>
                 </a>
               </div>
             </div>
