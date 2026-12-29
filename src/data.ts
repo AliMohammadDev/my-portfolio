@@ -3,7 +3,7 @@ import type { Translation } from './lang/en';
 // Keep links, identifiers, and numeric facts independent of the displayed language.
 export const personalData = {
   "email": "aloshmohammad2001@gmail.com",
-  "phone": "+963951548685",
+  "phone": "+963938117927",
   "github": "https://github.com/AliMohammadDev",
   "linkedin": "https://www.linkedin.com/in/aliahmedmohammad",
   "experienceYears": 5,
